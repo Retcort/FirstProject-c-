@@ -1,0 +1,51 @@
+﻿<Window x:Class="ProjectTAU.Structure_Window"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ProjectTAU"
+        mc:Ignorable="d"
+        Icon="/Resources/summator_graph.ico"
+        Title="Структурная схема" Height="450" Width="800" MinHeight="450" MinWidth="800">
+    <Canvas Background="White" Height="200" Width="400" >
+        <Line X1="50" Y1="120" X2="140" Y2="120" Stroke="Black" StrokeThickness="1.5" HorizontalAlignment="Left" Canvas.Left="-5" VerticalAlignment="Center"/>
+        <Line X1="140" Y1="120" X2="140" Y2="170" Stroke="Black" StrokeThickness="1.5" Canvas.Left="4" Canvas.Top="7"/>
+        <Line X1="140" Y1="220" X2="325" Y2="220" Stroke="Black" StrokeThickness="1.5" Canvas.Left="4" Canvas.Top="-44"/>
+        <Line X1="150" Y1="120" X2="350" Y2="120" Stroke="Black" StrokeThickness="1.5"/>
+        <Line X1="320" Y1="119" X2="320" Y2="176" Stroke="Black" StrokeThickness="1.5" HorizontalAlignment="Left" Canvas.Left="10" VerticalAlignment="Center"/>
+
+
+        <Polygon Points="200,50 195,45 195,55" Fill="Black" Canvas.Left="-65" Canvas.Top="70" HorizontalAlignment="Center" VerticalAlignment="Top" />
+        <Polygon Points="200,50 195,45 195,55" Fill="Black" Canvas.Left="22" Canvas.Top="201" RenderTransformOrigin="0.5,0.5" HorizontalAlignment="Left" VerticalAlignment="Center" >
+            <Polygon.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-90.069"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Polygon.RenderTransform>
+        </Polygon>
+        <Polygon Points="200,50 195,45 195,55" Fill="Black" Canvas.Left="152" Canvas.Top="70" />
+        <Viewbox Width="20" HorizontalAlignment="Left" Canvas.Left="132" VerticalAlignment="Center" Canvas.Top="72">
+            <Path Fill="Black"
+         Data="M89,307.15A68.81,68.81,0,1,0,157.85,376,68.89,68.89,0,0,0,89,307.15Zm11.49,66.51,33-33a56.66,56.66,0,0,1,2,67.95Zm22.82-42.94L90.47,363.6,56.39,329.52a56.62,56.62,0,0,1,67,1.2Zm-78.67,9.81L79.11,375,43.82,410.25a56.58,56.58,0,0,1,.86-69.72Z" Canvas.Left="101.15" Canvas.Top="-99.905" />
+        </Viewbox>
+        <Border BorderBrush="Black" BorderThickness="1.5" 
+                Canvas.Left="170" Canvas.Top="100" Width="60" Height="35"
+                Background="White">
+            <TextBlock Text="УУ" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14"/>
+        </Border>
+
+        <Border BorderBrush="Black" BorderThickness="1.5" 
+                Canvas.Left="260" Canvas.Top="100" Width="60" Height="35"
+                Background="White">
+            <TextBlock Text="ИУ" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14"/>
+        </Border>
+        <TextBlock Canvas.Left="20" Canvas.Top="115" FontSize="12">x(t)</TextBlock>
+        <TextBlock Canvas.Left="150" Canvas.Top="92" FontSize="12">e(t)</TextBlock>
+        <TextBlock Canvas.Left="235" Canvas.Top="87" FontSize="12" RenderTransformOrigin="0.479,0.504" HorizontalAlignment="Center" VerticalAlignment="Top">u(t)</TextBlock>
+        <TextBlock Canvas.Left="344" Canvas.Top="87" FontSize="12">y(t)</TextBlock>
+
+    </Canvas>
+</Window>
